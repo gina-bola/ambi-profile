@@ -1,0 +1,712 @@
+/* =========================================
+   AMBROSS MAGAT - PERSONAL PROFILE WEBSITE
+   External stylesheet for Module 7: Mastering Digital Typography
+   ========================================= */
+
+:root {
+  --page-bg: #0b2928;
+  --panel: #123b39;
+  --panel-light: #174541;
+  --teal: #267a76;
+  --teal-bright: #46aaa2;
+  --red: #4a1014;
+  --red-light: #c84b50;
+  --text: #f4f3ee;
+  --muted: #b9cbc6;
+  --line: rgba(244, 243, 238, 0.13);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 2.5rem 1.5rem;
+  background-color: var(--page-bg);
+  color: var(--text);
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+a {
+  color: inherit;
+}
+
+.page-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.8rem;
+  width: min(100%, 76rem);
+  margin: 0 auto;
+}
+
+.profile-card {
+  flex: 1 1 0;
+  min-width: 0;
+  overflow: hidden;
+  background: var(--panel);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 1.1rem;
+  box-shadow: 0 1.2rem 3rem rgba(0, 0, 0, 0.15);
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  min-height: 3.2rem;
+  padding: 0.7rem 1.5rem;
+  background: var(--teal);
+}
+
+.brand-mark {
+  display: flex;
+  gap: 0.45rem;
+  align-items: center;
+  text-decoration: none;
+}
+
+.brand-mark span {
+  display: block;
+  width: 0;
+  height: 0;
+  border-left: 0.42rem solid transparent;
+  border-right: 0.42rem solid transparent;
+  border-top: 0.72rem solid var(--text);
+}
+
+.main-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 1.2rem;
+}
+
+.main-nav a {
+  color: var(--text);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.main-nav a:hover,
+.main-nav a:focus-visible {
+  color: #ffd0cf;
+}
+
+.section-pad {
+  padding: 3.2rem 3rem;
+}
+
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 22rem;
+  overflow: hidden;
+  background: #103331;
+}
+
+.hero-copy {
+  position: relative;
+  z-index: 2;
+  width: 65%;
+}
+
+.eyebrow,
+.section-kicker {
+  margin: 0 0 0.75rem;
+  color: var(--teal-bright);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.hero h1 {
+  margin: 0;
+  font-family: "Alfa Slab One", Georgia, serif;
+  font-size: clamp(2.7rem, 5.4vw, 4.25rem);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: 0.015em;
+}
+
+.tagline {
+  margin: 0.9rem 0 0;
+  font-size: 1.05rem;
+  line-height: 1.45;
+}
+
+.short-rule {
+  display: block;
+  width: 2.8rem;
+  height: 0.2rem;
+  margin: 1.8rem 0 0.8rem;
+  background: var(--teal);
+}
+
+.hero-caption {
+  max-width: 20rem;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.art-frame {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-art {
+  position: absolute;
+  right: 0.5rem;
+  bottom: 0;
+  width: 43%;
+  height: 90%;
+  opacity: 0.98;
+}
+
+.hero-art img,
+.about-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: bottom center;
+}
+
+.about-section {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  min-height: 18rem;
+  background: var(--panel-light);
+}
+
+.section-copy {
+  flex: 1 1 55%;
+  min-width: 0;
+}
+
+h2 {
+  margin: 0 0 1rem;
+  font-family: "Alfa Slab One", Georgia, serif;
+  font-family: "Alfa Slab One", Georgia, serif;
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.section-copy > p:last-child {
+  max-width: 29rem;
+  margin: 0;
+  font-size: 0.98rem;
+}
+
+.about-art {
+  flex: 0 1 42%;
+  align-self: stretch;
+  min-height: 13rem;
+  margin: -1.5rem -1.5rem -3.2rem 0;
+}
+
+.love-section {
+  background: #103331;
+}
+
+.interest-grid {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.interest-card {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 11.5rem;
+  padding: 1.1rem 0.7rem;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  border-radius: 1rem;
+  background: var(--red);
+  text-align: center;
+}
+
+.interest-icon {
+  color: var(--red-light);
+  font-size: 2.8rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.interest-card h3 {
+  margin: 0.4rem 0 0.2rem;
+  color: var(--red-light);
+  font-family: "Alfa Slab One", Georgia, serif;
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+
+.interest-card p {
+  margin: 0;
+  color: #d9c5c4;
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+.projects-section {
+  background: var(--panel-light);
+}
+
+.section-intro {
+  margin: -0.4rem 0 1.4rem;
+  color: var(--muted);
+}
+
+.project-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+.project-card {
+  position: relative;
+  display: flex;
+  flex: 1 1 13rem;
+  flex-direction: column;
+  min-width: 0;
+  padding: 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.8rem;
+  background: #103331;
+}
+
+.project-number {
+  color: var(--teal-bright);
+  font-family: "Alfa Slab One", Georgia, serif;
+  font-size: 1.7rem;
+  line-height: 1;
+}
+
+.project-year {
+  margin: 0.8rem 0 0.35rem;
+  color: var(--teal-bright);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.project-card h3 {
+  margin: 0;
+  font-family: "Alfa Slab One", Georgia, serif;
+  font-size: 1.05rem;
+  font-weight: 400;
+}
+
+.project-card > p:not(.project-year) {
+  flex: 1;
+  margin: 0.65rem 0 1.2rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.project-card a {
+  align-self: flex-start;
+  padding-bottom: 0.2rem;
+  border-bottom: 1px solid var(--teal-bright);
+  color: var(--text);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+}
+
+.project-card a:hover,
+.project-card a:focus-visible {
+  color: #ffd0cf;
+  border-color: #ffd0cf;
+}
+
+.contact-section {
+  background: var(--panel);
+}
+
+.contact-line {
+  margin: 0.7rem 0;
+  font-size: 0.95rem;
+}
+
+.contact-line:first-of-type {
+  margin-top: 1.2rem;
+}
+
+.contact-line::first-letter {
+  color: var(--teal-bright);
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: 2.4rem;
+}
+
+.contact-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.55rem 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 0.5rem;
+  background: var(--red);
+  color: #e9d7d6;
+  font-size: 0.78rem;
+  text-decoration: none;
+}
+
+.contact-links a:hover,
+.contact-links a:focus-visible {
+  background: #641b20;
+}
+
+.contact-symbol {
+  display: inline-grid;
+  width: 1.25rem;
+  height: 1.25rem;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--red-light);
+  color: white;
+  font-weight: 700;
+}
+
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.8rem;
+  padding: 1.2rem 3rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.site-footer a {
+  color: var(--teal-bright);
+  text-decoration: none;
+}
+
+/* Right-hand typography and design reference panels */
+.style-guide {
+  display: flex;
+  flex: 0 0 18rem;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.guide-panel {
+  overflow: hidden;
+  padding: 1.8rem 1.6rem;
+  border-radius: 1.1rem;
+  background: var(--panel);
+}
+
+.guide-panel > h2 {
+  margin: 0;
+  font-family: "Alfa Slab One", Georgia, serif;
+  font-size: 1.05rem;
+  text-align: center;
+}
+
+.guide-divider {
+  height: 0.16rem;
+  margin: 0.9rem 0 1.6rem;
+  background: var(--teal);
+}
+
+.font-sample {
+  padding: 1.1rem 0 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.font-sample:last-child {
+  padding-bottom: 0.2rem;
+  border-bottom: 0;
+}
+
+.sample-aa {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--text);
+  font-size: 2.6rem;
+  line-height: 1.1;
+}
+
+.display-sample .sample-aa {
+  font-family: "Alfa Slab One", Georgia, serif;
+}
+
+.heading-sample .sample-aa {
+  font-family: "Alfa Slab One", Georgia, serif;
+  font-weight: 400;
+}
+
+.body-sample .sample-aa {
+  font-family: "DM Sans", Arial, sans-serif;
+  font-weight: 400;
+}
+
+.font-sample h3 {
+  margin: 0.35rem 0 0.3rem;
+  font-family: "Alfa Slab One", Georgia, serif;
+  font-size: 0.88rem;
+  font-weight: 400;
+}
+
+.font-sample p,
+.case-example p {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+}
+
+.font-sample ul,
+.case-example ul {
+  margin: 0.2rem 0 0;
+  padding-left: 1.2rem;
+  color: var(--text);
+  font-size: 0.88rem;
+}
+
+.font-sample small {
+  display: block;
+  margin-top: 0.65rem;
+  color: var(--muted);
+  font-size: 0.7rem;
+}
+
+.case-example {
+  margin-bottom: 1.4rem;
+}
+
+.case-example:last-child {
+  margin-bottom: 0;
+}
+
+.case-label {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  padding: 0.35rem 0.65rem;
+  border-radius: 0.35rem;
+  background: var(--red);
+  color: var(--red-light);
+  font-family: "Alfa Slab One", Georgia, serif;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+
+.swatches {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.swatches > div {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.swatch {
+  display: block;
+  flex: 0 0 2.4rem;
+  height: 2.4rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0.45rem;
+}
+
+.swatch-bg { background: #0b2928; }
+.swatch-panel { background: #123b39; }
+.swatch-accent { background: #267a76; }
+.swatch-red { background: #4a1014; }
+.swatch-white { background: #f4f3ee; }
+
+.swatches p {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.3;
+}
+
+.swatches small {
+  color: var(--muted);
+}
+
+/* Tablet and mobile layout: keep the profile first, with the style guide below. */
+@media (max-width: 900px) {
+  body {
+    padding: 1rem;
+  }
+
+  .page-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "profile"
+      "guide";
+    align-items: start;
+    gap: 1rem;
+    width: 100%;
+  }
+
+  .profile-card {
+    grid-area: profile;
+    display: block;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .style-guide {
+    grid-area: guide;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .section-pad {
+    padding: 2.4rem 2rem;
+  }
+
+  .site-footer {
+    padding-right: 2rem;
+    padding-left: 2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 0.7rem;
+  }
+
+  .page-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "profile"
+      "guide";
+    gap: 1rem;
+  }
+
+  .profile-card,
+  .style-guide {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .profile-card {
+    grid-area: profile;
+  }
+
+  .style-guide {
+    grid-area: guide;
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 0.9rem 1.1rem;
+  }
+
+  .main-nav {
+    justify-content: flex-start;
+    gap: 0.9rem;
+  }
+
+  .main-nav a {
+    font-size: 0.65rem;
+  }
+
+  .section-pad {
+    padding: 2rem 1.25rem;
+  }
+
+  .hero {
+    min-height: 26rem;
+    align-items: flex-start;
+  }
+
+  .hero-copy {
+    width: 100%;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.5rem, 13vw, 3.6rem);
+  }
+
+  .hero-art {
+    right: 0;
+    width: 62%;
+    height: 52%;
+    opacity: 0.55;
+  }
+
+  .about-section {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+
+  .about-art {
+    align-self: center;
+    width: 75%;
+    min-height: 11rem;
+    margin: 0;
+  }
+
+  .interest-grid {
+    flex-direction: column;
+  }
+
+  .interest-card {
+    min-height: 9rem;
+  }
+
+  .project-grid {
+    flex-direction: column;
+  }
+
+  .project-card {
+    flex-basis: auto;
+  }
+
+  .contact-links {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .contact-links a {
+    width: 100%;
+  }
+
+  .site-footer {
+    flex-direction: column;
+    padding: 1.2rem 1.25rem;
+  }
+}
